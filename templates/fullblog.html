@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="container-fluid p-5 mt-3">
+    <img src="{{gist.image.url}}" alt="">
+</div>
+
+<div class="lead text-success test-center">
+    <h2>{{gist.title}}, {{gist.time_of_read}} mins read</h2>
+    <p>{{gist.create_at}}</p>
+</div>
+
+<div class="container mt-3 text-center text-dark">
+    <p>{{gist.content}}</p>
+</div>
+
+{% endblock %}

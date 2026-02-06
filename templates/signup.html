@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block content%}
+
+<h1>Signup Form</h1>
+<form method="post">
+    {% csrf_token %}
+    <input type="text" name="username" placeholder="Username" required class="form-control mb-3"> <br> <br>
+
+    <input type="password" name="password" placeholder="Password" required class="form-control mb-3"> <br> <br>
+
+    <button type="submit">
+        Signup
+    </button>
+</form>
+<p>Already have an account? <a href="{% url 'login'%}">Login</a></p>
+
+
+{% endblock %}
